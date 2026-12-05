@@ -9,11 +9,11 @@ description = "FastAPI application with NLP capabilities"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-  "fastapi==0.163.1",
-  "uvicorn[standard]==0.54.0",
+  "fastapi==0.165.2",
+  "uvicorn[standard]==0.55.0",
   "transformers[torch]==5.23.0",
   "sentence-transformers==6.3.0",
-  "pydantic-settings==2.16.3",
+  "pydantic-settings==2.16.4",
   "torch==2.15.0",
   "accelerate==1.15.0",
 ]
